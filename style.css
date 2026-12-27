@@ -1,0 +1,860 @@
+@charset "UTF-8";
+
+
+:root {
+  --fond: #08080d;
+  --surface: #101018;
+  --texte: #f4f2fb;
+  --texte-gris: #a09caf;
+  --violet: #a78bfa;
+  --bordure: rgba(255, 255, 255, .1);
+  --police: 'DM Sans', sans-serif;
+  --police-titre: 'Space Grotesk', sans-serif;
+}
+
+/* ===== RÉGLAGES GÉNÉRAUX ===== */
+/* Supprime les marges par défaut */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Défilement doux ; la marge évite que l'en-tête cache les titres */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+/* Page : balise <body> */
+body {
+  background: var(--fond);
+  color: var(--texte);
+  font-family: var(--police);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* Liens : balise <a> */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Boutons et champs : même police que la page */
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+/* Centre le contenu et limite sa largeur */
+.conteneur {
+  width: min(1120px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+/* Espace en haut et en bas de chaque <section> */
+.section {
+  padding: 115px 0;
+}
+
+/* Fond un peu différent pour alterner les sections */
+.fond-alterne {
+  background: #0c0c13;
+}
+
+/* ===== EN-TÊTE : <header class="en-tête"> ===== */
+.en-tête {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(8, 8, 13, .85);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--bordure);
+}
+
+/* Barre de navigation : <nav> */
+.navigation {
+  height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo (en-tête et pied de page) */
+.logo {
+  font: 700 1.65rem var(--police-titre);
+  letter-spacing: -2px;
+}
+
+.logo span {
+  color: var(--violet);
+}
+
+/* Liste des liens : <ul> */
+.menu-liens {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+  color: var(--texte-gris);
+  font-size: .88rem;
+}
+
+/* Chaque lien du menu, et son état survolé ou actif */
+.menu-liens a {
+  transition: .25s;
+}
+
+.menu-liens a:hover,
+.menu-liens a.lien-actif {
+  color: var(--texte);
+}
+
+/* Lien « Me contacter » encadré */
+.menu-contact {
+  border: 1px solid var(--bordure);
+  padding: 11px 17px;
+  border-radius: 5px;
+  color: var(--texte) !important;
+}
+
+.menu-contact span {
+  color: var(--violet);
+  margin-left: 8px;
+}
+
+/* Bouton du menu : caché sur grand écran */
+.bouton-menu {
+  display: none;
+  background: none;
+  border: 0;
+}
+
+/* ===== PRÉSENTATION : <section class="presentation"> ===== */
+/* Deux colonnes : texte à gauche, photos à droite */
+.presentation {
+  min-height: calc(100vh - 78px);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  position: relative;
+  padding-top: 60px;
+  padding-bottom: 100px;
+}
+
+/* Petit texte violet au-dessus des titres */
+.surtitre,
+.numero-section {
+  font-size: .7rem;
+  letter-spacing: 2px;
+  color: var(--violet);
+  font-weight: 700;
+}
+
+/* Point vert « disponible » */
+.point-disponible {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #80e0a2;
+  margin-right: 9px;
+  box-shadow: 0 0 12px #80e0a2;
+}
+
+/* « Bonjour, je suis » */
+.presentation-salut {
+  color: var(--texte-gris);
+  margin-top: 28px;
+  font-size: 1.05rem;
+}
+
+/* Grand titre : <h1> */
+h1 {
+  font: 700 clamp(3.2rem, 7vw, 5.8rem)/.98 var(--police-titre);
+  letter-spacing: -4px;
+  margin: 12px 0 22px;
+}
+
+/* Parties des titres colorées en violet */
+h1 span,
+.titre-section h2 span,
+.appel-action h2 span {
+  color: var(--violet);
+}
+
+/* Sous-titre : <h2> de la présentation */
+.presentation h2 {
+  font: 500 clamp(1rem, 2vw, 1.25rem) var(--police-titre);
+  color: #d9d5e5;
+}
+
+/* Barre verticale du sous-titre */
+.separateur {
+  color: var(--violet);
+}
+
+/* Paragraphe de description */
+.presentation-description {
+  max-width: 520px;
+  color: var(--texte-gris);
+  margin: 20px 0 30px;
+}
+
+/* Rangée des boutons */
+.presentation-boutons {
+  display: flex;
+  gap: 13px;
+  flex-wrap: wrap;
+}
+
+/* Liens des réseaux sociaux */
+.reseaux-sociaux {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  margin-top: 45px;
+  font-size: .76rem;
+  color: var(--texte-gris);
+  flex-wrap: wrap;
+}
+
+.reseaux-sociaux>span {
+  font-size: .64rem;
+  letter-spacing: 1.5px;
+  color: #777284;
+}
+
+.reseaux-sociaux a:hover {
+  color: var(--violet);
+}
+
+/* Zone des deux photos en costume, côte à côte */
+.presentation-photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* Cadre d'une photo : <figure> (position nécessaire pour passer au premier plan) */
+.photo-costume {
+  position: relative;
+  border-radius: 3px;
+  cursor: zoom-in;
+  transition: transform .4s ease, box-shadow .4s ease;
+}
+
+/* La deuxième photo est un peu décalée vers le bas */
+.photo-costume:nth-child(2) {
+  top: 40px;
+}
+
+/* La photo garde son fond d'origine et n'est pas rognée */
+.photo-costume img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 10%;
+  border: 3.5px solid rgba(167, 139, 250, 0.836);
+}
+
+/* AGRANDISSEMENT quand le curseur passe sur la photo (ou au toucher) */
+.photo-costume:hover,
+.photo-costume:focus {
+  transform: scale(1.35);
+  z-index: 5;
+  box-shadow: 0 25px 70px #000c;
+  border-radius: 20%;
+}
+
+/* La photo de gauche s'agrandit vers la droite, celle de droite vers la gauche */
+.photo-costume:nth-child(1) {
+  transform-origin: left center;
+}
+
+.photo-costume:nth-child(2) {
+  transform-origin: right center;
+}
+
+/* « Défiler pour explorer » */
+.indice-defilement {
+  position: absolute;
+  bottom: 25px;
+  left: 0;
+  color: #777284;
+  font-size: .62rem;
+  letter-spacing: 1.5px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.indice-defilement span {
+  height: 34px;
+  width: 1px;
+  background: var(--violet);
+}
+
+/* ===== BOUTONS ===== */
+/* Forme commune à tous les boutons */
+.bouton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  padding: 13px 19px;
+  border-radius: 5px;
+  font-size: .88rem;
+  font-weight: 700;
+  transition: .25s;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+/* Bouton violet */
+.bouton-principal {
+  background: var(--violet);
+  color: #100d19;
+}
+
+.bouton-principal:hover {
+  background: #c4b5fd;
+  transform: translateY(-3px);
+}
+
+/* Bouton transparent avec bordure */
+.bouton-secondaire {
+  border-color: var(--bordure);
+}
+
+.bouton-secondaire:hover {
+  border-color: var(--violet);
+  color: var(--violet);
+}
+
+/* ===== TITRES DES SECTIONS ===== */
+.titre-section {
+  margin-bottom: 55px;
+}
+
+.titre-section h2,
+.appel-action h2 {
+  font: 600 clamp(2.3rem, 5vw, 4.2rem)/1.08 var(--police-titre);
+  letter-spacing: -2px;
+  margin-top: 17px;
+}
+
+/* ===== À PROPOS ===== */
+/* Deux colonnes */
+.a-propos-grille {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+/* Photo en polo jaune */
+.a-propos-photo {
+  display: block;
+  width: 70%;
+  height: auto;
+  border: 3.5px solid #924fbe;
+  max-width: 420px;
+  border-radius: 10px;
+  margin-bottom: 28px;
+}
+
+.a-propos-photo {
+  position: relative;
+  border-radius: 35.6px;
+  cursor: zoom-out;
+  transition: transform .4s ease, box-shadow .4s ease;
+}
+
+.a-propos-photo:hover,
+.a-propos-photo:focus {
+  transform: scale(1.18);
+}
+
+/* Citation */
+.citation {
+  font: 500 clamp(1.3rem, 2.5vw, 1.8rem)/1.4 var(--police-titre);
+  color: #e8e3f5;
+  max-width: 450px;
+}
+
+.citation:hover,
+.citation:focus {
+  transform: translateY(-3px);
+}
+/* Paragraphes */
+.a-propos-texte p {
+  color: var(--texte-gris);
+  margin-bottom: 18px;
+}
+
+.a-propos-texte strong {
+  color: var(--texte);
+}
+
+/* Les trois points forts 01, 02, 03 */
+.points-forts {
+  display: flex;
+  gap: 35px;
+  margin-top: 35px;
+  padding-top: 25px;
+  border-top: 1px solid var(--bordure);
+}
+
+.points-forts div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.points-forts strong {
+  font: 600 1.6rem var(--police-titre);
+  color: var(--violet);
+}
+
+.points-forts span {
+  font-size: .75rem;
+  color: var(--texte-gris);
+  line-height: 1.4;
+}
+
+/* ===== COMPÉTENCES ===== */
+/* Trois colonnes */
+.competences-grille {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+}
+
+/* Carte : <article> */
+.carte-competence {
+  background: var(--surface);
+  border: 1px solid var(--bordure);
+  padding: 29px 25px;
+  border-radius: 7px;
+}
+
+.carte-competence:hover,
+.carte-projet:hover {
+  transform: translateY(-6px);
+  border-color: #a78bfa66;
+}
+
+/* Icône, titres et textes des cartes */
+.competence-icone {
+  font: 600 2rem var(--police-titre);
+  color: var(--violet);
+  margin-bottom: 20px;
+}
+
+.carte-competence h3,
+.projet-infos h3 {
+  font: 600 1.2rem var(--police-titre);
+  margin-bottom: 10px;
+}
+
+.carte-competence p {
+  font-size: .88rem;
+  color: var(--texte-gris);
+  min-height: 75px;
+}
+
+/* Petites étiquettes (HTML5, C++, etc.) */
+.etiquettes {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.etiquettes span {
+  font-size: .67rem;
+  color: #c5b8ed;
+  background: #a78bfa14;
+  border: 1px solid #a78bfa25;
+  padding: 5px 9px;
+  border-radius: 3px;
+}
+
+/* Remarque sous les grilles */
+.remarque {
+  font-size: .75rem;
+  color: #777284;
+  margin-top: 23px;
+}
+
+/* ===== PROJETS ===== */
+/* Deux cartes de projet */
+.projets-grille {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.carte-projet {
+  background: var(--surface);
+  border: 1px solid var(--bordure);
+  border-radius: 7px;
+  padding: 12px;
+}
+
+/* Zone illustrée en haut de la carte */
+.projet-illustration {
+  height: 215px;
+  border-radius: 4px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.projet-numero {
+  position: absolute;
+  top: 13px;
+  left: 14px;
+  font-size: .6rem;
+  letter-spacing: 1.5px;
+  color: #ffffffa8;
+}
+
+/* Les trois couleurs de fond */
+.fond-violet {
+  background: radial-gradient(circle at 70% 30%, #6d4baf, #241a3b 70%);
+}
+
+.fond-bleu {
+  background: radial-gradient(circle at 30% 30%, #245d85, #101c32 75%);
+}
+
+.fond-rose {
+  background: radial-gradient(circle at 70% 20%, #8d477c, #321d3c 75%);
+}
+
+.projet-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.projet-illustration > .projet-photo {
+  position: absolute;
+  inset: 0;
+}
+
+.projet-captures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  height: 100%;
+  padding: 36px 8px 8px;
+}
+
+.projet-numero {
+  z-index: 1;
+  background: #000b;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+/* Dessin du tableau de bord (projet 3) */
+.tableau-bord {
+  width: 75%;
+  height: 140px;
+  background: #171323;
+  border: 1px solid #ffffff25;
+  border-radius: 5px;
+  display: flex;
+  padding: 12px;
+  gap: 10px;
+  box-shadow: 0 15px 35px #0005;
+}
+
+.tableau-menu {
+  width: 22%;
+  background: #a78bfa26;
+  border-radius: 3px;
+}
+
+.tableau-contenu {
+  flex: 1;
+}
+
+.tableau-contenu>span {
+  display: block;
+  width: 60%;
+  height: 6px;
+  background: #a78bfa55;
+  margin: 6px 0;
+  border-radius: 3px;
+}
+
+.tableau-contenu>span:nth-child(2) {
+  width: 38%;
+  background: #ffffff24;
+}
+
+/* Barres du graphique et leurs hauteurs */
+.tableau-graphique {
+  height: 65px;
+  display: flex;
+  align-items: end;
+  gap: 7px;
+  margin-top: 10px;
+}
+
+/* Texte et flèche sous l'illustration */
+.projet-infos {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 20px 8px 0;
+}
+
+.projet-infos p {
+  min-height: 60px;
+  font-size: .8rem;
+  color: var(--texte-gris);
+}
+
+.projet-fleche {
+  font-size: 1.4rem;
+  color: var(--violet);
+}
+
+/* ===== GALERIE ===== */
+/* Photos alignées et centrées, trois par rangée */
+.galerie-grille {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* Chaque photo : <img> */
+.galerie-photo {
+  width: calc((80% - 32px) / 2);
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 3px solid var(--bordure);
+  color: var(--violet);
+}
+
+/* ===== APPEL À L'ACTION ===== */
+.appel-action {
+  padding: 100px 0;
+  background: linear-gradient(110deg, #171226, #0c0c13 65%);
+  border-block: 1px solid var(--bordure);
+}
+
+.appel-action h2 {
+  margin: 18px 0 28px;
+}
+
+/* ===== CONTACT ===== */
+/* Deux colonnes */
+.contact-grille {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+}
+
+/* Texte et adresse e-mail */
+.contact-texte p {
+  color: var(--texte-gris);
+  max-width: 390px;
+  margin-bottom: 30px;
+}
+
+.contact-email {
+  font: 600 clamp(1.1rem, 2.5vw, 1.8rem) var(--police-titre);
+  border-bottom: 1px solid #a78bfa66;
+  padding-bottom: 8px;
+}
+
+.contact-email span {
+  color: var(--violet);
+}
+
+/* Formulaire : <form>, <label>, <input>, <textarea> */
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.formulaire label {
+  font-size: .78rem;
+  color: #d9d4e6;
+  margin-top: 8px;
+}
+
+.formulaire input,
+.formulaire textarea {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--bordure);
+  border-radius: 4px;
+  padding: 13px;
+  color: var(--texte);
+  outline: none;
+  resize: vertical;
+}
+
+/* Bordure violette sur le champ sélectionné */
+.formulaire input:focus,
+.formulaire textarea:focus {
+  border-color: var(--violet);
+}
+
+/* Bouton d'envoi et remarque */
+.formulaire .bouton {
+  align-self: flex-start;
+  margin-top: 12px;
+}
+
+.formulaire-remarque {
+  font-size: .72rem;
+  color: var(--texte-gris);
+}
+
+/* ===== PIED DE PAGE : <footer class="pieds"> ===== */
+.pieds {
+  border-top: 1px solid var(--bordure);
+  padding: 28px 0;
+}
+
+.pieds-contenu {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.pieds p {
+  font-size: .75rem;
+  color: var(--texte-gris);
+  flex: 1;
+}
+
+.pieds p strong {
+  color: var(--texte);
+}
+
+.pieds-retour,
+.pieds-droits {
+  font-size: .65rem;
+  color: var(--texte-gris);
+  letter-spacing: 1px;
+}
+
+.pieds-retour:hover {
+  color: var(--violet);
+}
+
+/* ===== ANIMATION D'APPARITION au défilement (activée par script.js) ===== 
+.apparition { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease, border-color .3s; }
+.apparition.visible { opacity: 1; transform: translateY(0); }*/
+
+/* ===== TABLETTE ET TÉLÉPHONE (900px et moins) ===== */
+@media (max-width: 900px) {
+
+  /* Le menu devient un bouton à deux traits */
+  .bouton-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px;
+  }
+
+  .bouton-menu span {
+    width: 24px;
+    height: 2px;
+    background: white;
+  }
+
+  .menu-liens {
+    display: none;
+    position: absolute;
+    top: 78px;
+    left: 0;
+    right: 0;
+    background: #0d0d14;
+    border-bottom: 1px solid var(--bordure);
+    padding: 22px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+  }
+
+  .menu-liens.menu-ouvert {
+    display: flex;
+  }
+
+  .menu-contact {
+    display: inline-block;
+    text-align: center;
+  }
+
+  /* Une seule colonne partout */
+  .presentation,
+  .a-propos-grille,
+  .contact-grille,
+  .competences-grille,
+  .projets-grille {
+    grid-template-columns: 1fr;
+  }
+
+  .presentation-photos {
+    margin-bottom: 40px;
+  }
+}
+
+/* ===== TÉLÉPHONE (650px et moins) ===== */
+@media (max-width: 650px) {
+  .conteneur {
+    width: min(100% - 36px, 520px);
+  }
+
+  .section {
+    padding: 80px 0;
+  }
+
+  .titre-section {
+    margin-bottom: 38px;
+  }
+
+  h1 {
+    letter-spacing: -3px;
+  }
+
+  .indice-defilement {
+    bottom: 15px;
+  }
+
+  /* Galerie : deux photos par rangée */
+  .galerie-photo {
+    width: calc((100% - 16px) / 2);
+  }
+
+  .pieds p {
+    flex-basis: calc(100% - 70px);
+  }
+
+  .pieds-droits {
+    width: 100%;
+  }
+}

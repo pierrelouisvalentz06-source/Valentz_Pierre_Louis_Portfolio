@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Valentz Pierre Louis, développeur informatique.">
+  <title>Valentz Pierre Louis | Développeur informatique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="en-tête" id="haut">
+    <nav class="navigation conteneur">
+      <a class="logo" href="#accueil" aria-label="Accueil">PLV<span>.</span></a>
+      <button class="bouton-menu" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+      <ul class="menu-liens">
+        <li><a href="#accueil" class="lien-actif">Accueil</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#contact" class="menu-contact">Me contacter <span>↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section presentation conteneur" id="accueil">
+      <!-- Colonne de gauche : le texte -->
+      <div class="presentation-texte apparition">
+        <div class="surtitre"><span class="point-disponible"></span> DISPONIBLE POUR DE NOUVEAUX PROJETS</div>
+        <p class="presentation-salut">Bonjour, je suis</p>
+        <h1>Valentz<br><span>Pierre Louis.</span></h1>
+        <h2>Développeur informatique <span class="separateur">|</span> Créateur digital</h2>
+        <p class="presentation-description">Je transforme les idées en expériences numériques modernes. Passionné par la
+          programmation, la technologie et la création de solutions utiles.</p>
+        <div class="presentation-boutons">
+          <a class="bouton bouton-principal" href="#projets">Découvrir mes projets <span>↗</span></a>
+          <a class="bouton bouton-secondaire" href="#contact">Parlons ensemble</a>
+        </div>
+
+        <div class="reseaux-sociaux">
+          <span>RETROUVEZ-MOI</span>
+          <a href="https://wa.me/50932359643" target="_blank" rel="noreferrer">Whatsapp ↗</a>
+          <a href="https://www.instagram.com/ing_ghost_2.0" target="_blank" rel="noreferrer">Instagram ↗</a>
+          <a href="https://www.facebook.com/Pierre Louis Valentz" target="_blank" rel="noreferrer">Facebook ↗</a>
+          <a href="https://github.com/Ghost_Scofield" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+
+      <div class="presentation-photos apparition">
+        <figure class="photo-costume" tabindex="0">
+          <img src="images/costume-20.jpg" alt="Valentz en costume bleu, les mains dans les poches">
+        </figure>
+        <figure class="photo-costume" tabindex="0">
+          <img src="images/Costume-10.jpg" alt="Valentz en costume bleu, les mains jointes">
+        </figure>
+      </div>
+
+      <a class="indice-defilement" href="#apropos"><span></span> DÉFILER POUR EXPLORER</a>
+    </section>
+
+    <section class="section a-propos fond-alterne" id="apropos">
+      <div class="conteneur">
+        <div class="titre-section apparition">
+          <p class="numero-section">01 / À PROPOS</p>
+          <h2>Un esprit curieux.<br><span>Une vision sans limites.</span></h2>
+        </div>
+        <div class="a-propos-grille">
+          <div class="apparition">
+            <img class="a-propos-photo" src="images/polo-jaune.jpg" alt="Valentz en polo jaune avec son sac à dos"
+              loading="lazy">
+            <p class="citation">« La technologie prend tout son sens lorsqu'elle permet de créer, simplifier et faire
+              évoluer le monde. »</p>
+          </div>
+          <div class="a-propos-texte apparition">
+            <p>Je suis <strong>Valentz Pierre Louis</strong>, étudiant et passionné d'informatique. Je m'intéresse au
+              développement logiciel, à la création web et aux nouvelles technologies.</p>
+            <p>Mon objectif est de continuer à apprendre, construire des projets concrets et développer des solutions
+              numériques qui répondent à de vrais besoins.</p>
+            <div class="points-forts">
+              <div><strong>01</strong><span>Apprendre<br>chaque jour</span></div>
+              <div><strong>02</strong><span>Créer avec<br>intention</span></div>
+              <div><strong>03</strong><span>Évoluer sans<br>limites</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section competences" id="competences">
+      <div class="conteneur">
+        <div class="titre-section apparition">
+          <p class="numero-section">02 / COMPÉTENCES</p>
+          <h2>Les outils pour<br><span>donner vie aux idées.</span></h2>
+        </div>
+        <div class="competences-grille">
+          <article class="carte-competence apparition">
+            <div class="competence-icone">⌘</div>
+            <h3>Développement web</h3>
+            <p>Création de pages et interfaces web modernes, adaptables et interactives.</p>
+            <div class="etiquettes"><span>HTML5</span><span>CSS3</span></div>
+          </article>
+          <article class="carte-competence apparition">
+            <div class="competence-icone">{ }</div>
+            <h3>Programmation</h3>
+            <p>Logique algorithmique et développement de programmes.</p>
+            <div class="etiquettes"><span>C</span><span>C++</span><span>Algorithmique</span></div>
+          </article>
+          <article class="carte-competence apparition">
+            <div class="competence-icone">✳</div>
+            <h3>Création digitale</h3>
+            <p>Intérêt pour le design graphique, la présentation visuelle et l'expérience utilisateur.</p>
+            <div class="etiquettes"><span>Graphic design</span><span>Video Graphic</span></div>
+          </article>
+        </div>
+        <p class="remarque">Cette liste présente mes domaines d'intérêt et d'apprentissage. Elle sera mise à jour au fil
+          de mon évolution.</p>
+      </div>
+    </section>
+
+    <section class="section projets fond-alterne" id="projets">
+      <div class="conteneur">
+        <div class="titre-section apparition">
+          <p class="numero-section">03 / PROJETS</p>
+          <h2>Du code. Des idées.<br><span>Des réalisations.</span></h2>
+        </div>
+        <div class="projets-grille">
+          <article class="carte-projet apparition">
+            <div class="projet-illustration fond-violet"><span class="projet-numero">01 / WEB</span>
+              <img class="projet-photo" src="images/Site_kafe.png" alt="Aperçu du site Kafe Lakay">
+            </div>
+
+            <div class="projet-infos">
+              <div>
+                <h3>Site web de promotion</h3>
+                <p>Une interface moderne pour présenter une activité ou un service.</p>
+              </div><span class="projet-fleche">↗</span>
+            </div>
+            <div class="etiquettes"><span>HTML</span><span>CSS</span></div>
+          </article>
+          <article class="carte-projet apparition">
+            <div class="projet-illustration fond-bleu"><span class="projet-numero">02 / C & C++</span>
+              <div class="projet-captures">
+                <img class="projet-photo" src="images/Projet_C.png" alt="Première capture du programme en C">
+                <img class="projet-photo" src="images/Projet_C2.png" alt="Deuxième capture du programme en C">
+              </div>
+            </div>
+
+            <div class="projet-infos">
+              <div>
+                <h3>Applications console</h3>
+                <p>Programmes interactifs Machine et utilisateur, concu pour faire la gestion d'une pharmacie.</p>
+              </div><span class="projet-fleche">↗</span>
+            </div>
+            <div class="etiquettes"><span>C et c++</span><span>Logique</span></div>
+          </article>
+        </div>
+        <p class="remarque">Ce sont mes differents projet que j'ai réalisés durant l'année 2026.</p>
+      </div>
+    </section>
+
+    <section class="section galerie" id="galerie">
+      <div class="conteneur">
+        <div class="titre-section apparition">
+          <p class="numero-section">04 / GALERIE</p>
+          <h2>Quelques moments<br><span>en images.</span></h2>
+        </div>
+        <div class="galerie-grille">
+          <img class="galerie-photo apparition" src="images/polo-blanc.jpg"
+            alt="Valentz en polo blanc devant un bâtiment" loading="lazy">
+          <img class="galerie-photo apparition" src="images/duo-portrait.jpg" alt="Portrait de Valentz avec une amie"
+            loading="lazy">
+          <img class="galerie-photo apparition" src="images/duo-debout.jpg"
+            alt="Valentz et une amie debout devant les palmiers" loading="lazy">
+          <img class="galerie-photo apparition" src="images/groupe-1.jpg" alt="Valentz souriant avec un groupe d'amis"
+            loading="lazy">
+          <img class="galerie-photo apparition" src="images/Soutenance-05.jpg"
+            alt="Valentz en discussion avec un groupe d'amis" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="appel-action">
+      <div class="conteneur apparition">
+        <p class="numero-section">UN PROJET EN TÊTE ?</p>
+        <h2>Construisons quelque<br><span>chose de remarquable.</span></h2><a class="bouton bouton-principal"
+          href="#contact">Entrer en contact <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="conteneur">
+        <div class="titre-section apparition">
+          <p class="numero-section">05 / CONTACT</p>
+          <h2>Faisons<br><span>connaissance.</span></h2>
+        </div>
+        <div class="contact-grille">
+          <div class="contact-texte apparition">
+            <p>Une idée, une collaboration ou simplement envie d'échanger autour de la technologie ? N'hésite pas à me
+              contacter.</p><a class="contact-email" href="mailto:tonemail@example.com">pierrelouisvalentz06@gmail.com
+              <span>↗</span></a>
+          </div>
+          <form class="formulaire apparition" id="contactForm">
+            <label for="name">Votre nom</label><input id="name" name="name" type="text" placeholder="Nom complet"
+              required>
+            <label for="email">Votre e-mail</label><input id="email" name="email" type="email"
+              placeholder="tonemail@gmail.com" required>
+            <label for="message">Votre message</label><textarea id="message" name="message" rows="4"
+              placeholder="Parlons de votre idée..." required></textarea>
+            <button class="bouton bouton-principal" type="submit">Préparer le message <span>↗</span></button>
+            <p class="formulaire-remarque" id="formNote">Le bouton ouvrira votre application e-mail.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pieds">
+    <div class="pieds-contenu conteneur">
+      <a class="logo" href="#haut">GHO$T<span>.</span></a>
+      <p>Conçu avec passion par <strong>Valentz Pierre Louis</strong>.</p>
+      <a href="#haut" class="pieds-retour">RETOUR EN HAUT ↑</a>
+      <span class="pieds-droits">© <span id="year"></span> — Tous droits réservés. 2026</span>
+    </div>
+  </footer>
+</body>
+</html>

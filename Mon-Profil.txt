@@ -1,0 +1,38 @@
+﻿PRÉSENTATION — VALENTZ PIERRE LOUIS
+Développeur informatique | Créateur digital
+
+QUI SUIS-JE ?
+Je m'appelle Valentz Pierre Louis. Je suis étudiant et passionné d'informatique.
+Je m'intéresse au développement logiciel, à la création web et aux nouvelles
+technologies. J'aime transformer les idées en expériences numériques modernes
+et créer des solutions utiles.
+
+MON OBJECTIF
+Continuer à apprendre, construire des projets concrets et développer des
+solutions numériques qui répondent à de vrais besoins.
+
+MES COMPÉTENCES ET DOMAINES D'APPRENTISSAGE
+- Développement web : HTML5, CSS3
+- Programmation : C, C++, algorithmique
+- Création digitale : design graphique
+
+MES PROJETS
+- Kafe Lakay : site web vitrine.
+- Application console en C++ : programme interactif avec création de compte,
+  confirmation du mot de passe et attribution d'un identifiant utilisateur.
+- Portfolio personnel : site adapté à l'ordinateur et au téléphone.
+
+MA PHILOSOPHIE
+« La technologie prend tout son sens lorsqu'elle permet de créer, simplifier
+et faire évoluer le monde. »
+Apprendre chaque jour. Créer avec intention. Évoluer sans limites.
+
+Je suis disponible pour de nouveaux projets.
+
+CONTACT (à compléter)
+Ville / Pays : Haiti
+E-mail : pierrelouisvalentz06@gmail.com
+WhatsApp : (+509) 3235-9643
+GitHub : @pierrelouisvalentz06-source
+Autres réseaux : Instagram, Snapchat, X : @ing_ghost_2.0
+		 Facebook : Pierre Louis Valentz
